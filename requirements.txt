@@ -1,0 +1,5 @@
+# Core (Python 3.9+) is standard-library only; nothing required for the engine or tests.
+# Optional dependencies for the self-improving knowledge pipeline:
+crawl4ai>=0.3.0       # optional: richer page parsing for tools/knowledge_updater.py
+# Test runner:
+pytest>=7.0

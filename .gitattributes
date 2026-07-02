@@ -1,0 +1,14 @@
+# Normalize line endings across platforms for a clean, portable repository.
+* text=auto eol=lf
+
+# Explicit text types
+*.md       text eol=lf
+*.py       text eol=lf
+*.txt      text eol=lf
+LICENSE    text eol=lf
+.gitignore text eol=lf
+
+# Binary
+*.png  binary
+*.jpg  binary
+*.pdf  binary
